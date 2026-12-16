@@ -50,15 +50,15 @@ My goal is to advance in Machine Learning and AI and integrate data-driven solut
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats-six-seven.vercel.app/api?username=joshuajohnsonnn&show_icons=true&count_private=true&theme=transparent&title_color=00bfff&icon_color=00bfff&text_color=ffffff"
+      srcset="https://github-readme-stats.vercel.app/api?username=joshuajohnsonnn&show_icons=true&theme=transparent&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF&hide_border=true"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://github-readme-stats-six-seven.vercel.app/api?username=joshuajohnsonnn&show_icons=true&count_private=true&theme=default"
+      srcset="https://github-readme-stats.vercel.app/api?username=joshuajohnsonnn&show_icons=true&theme=default&hide_border=true"
     />
     <img
       height="180"
-      src="https://github-readme-stats-six-seven.vercel.app/api?username=joshuajohnsonnn&show_icons=true&count_private=true&theme=default"
+      src="https://github-readme-stats.vercel.app/api?username=joshuajohnsonnn&show_icons=true&theme=default&hide_border=true"
       alt="Joshua Johnson's GitHub Stats"
     />
   </picture>
@@ -66,15 +66,15 @@ My goal is to advance in Machine Learning and AI and integrate data-driven solut
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=joshuajohnsonnn&layout=compact&langs_count=8&theme=transparent&title_color=00bfff&text_color=ffffff"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=joshuajohnsonnn&layout=compact&langs_count=8&theme=transparent&title_color=00BFFF&text_color=FFFFFF&hide_border=true"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=joshuajohnsonnn&layout=compact&langs_count=8&theme=default"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=joshuajohnsonnn&layout=compact&langs_count=8&theme=default&hide_border=true"
     />
     <img
       height="180"
-      src="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=joshuajohnsonnn&layout=compact&langs_count=8&theme=default"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshuajohnsonnn&layout=compact&langs_count=8&theme=default&hide_border=true"
       alt="Top Languages"
     />
   </picture>
