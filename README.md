@@ -45,24 +45,7 @@ My goal is to advance in Machine Learning and AI and integrate data-driven solut
 
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api?username=joshuajohnsonnn&show_icons=true&theme=transparent&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF&hide_border=true"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-readme-stats.vercel.app/api?username=joshuajohnsonnn&show_icons=true&theme=default&hide_border=true"
-    />
-    <img
-      height="180"
-      src="https://github-readme-stats.vercel.app/api?username=joshuajohnsonnn&show_icons=true&theme=default&hide_border=true"
-      alt="Joshua Johnson's GitHub Stats"
-    />
-  </picture>
-
+<div align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
@@ -79,3 +62,10 @@ My goal is to advance in Machine Learning and AI and integrate data-driven solut
     />
   </picture>
 </p>
+
+<div align="center">
+
+<!-- 4. Contribution Activity Graph -->
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=joshuajohnsonnn&bg_color=0D1117&color=FFFFFF&line=00BFFF&point=00BFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+</div>
